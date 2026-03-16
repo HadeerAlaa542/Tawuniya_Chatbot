@@ -1,0 +1,9 @@
+[المستند 5056]
+العنوان: Deductible (Co-payment)
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: Amount, if any, payable by the beneficiary upon receiving outpatient treatment a
+
+56. Deductible (Co-payment): Amount, if any, payable by the beneficiary upon receiving
+outpatient treatment as specified in the policy schedule, excluding emergencies and
+inpatient treatment.

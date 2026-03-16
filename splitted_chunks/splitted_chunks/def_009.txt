@@ -1,0 +1,8 @@
+[المستند 5009]
+العنوان: Start date
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: The date indicated in the policy schedule at which insurance coverage begins.
+
+9. Start date: The date indicated in the policy schedule at which insurance coverage
+begins.

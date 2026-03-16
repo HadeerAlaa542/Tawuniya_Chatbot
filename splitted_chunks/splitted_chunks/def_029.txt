@@ -1,0 +1,9 @@
+[المستند 5029]
+العنوان: Vehicle
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: Every means of transport on wheels or track, and are driven or carried by automa
+
+29. Vehicle: Every means of transport on wheels or track, and are driven or carried by
+automatic or animal force, including any mechanical or electric vehicle, whether it is a
+car or bus, private or public.

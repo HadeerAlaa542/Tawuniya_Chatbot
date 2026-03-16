@@ -1,0 +1,9 @@
+[المستند 5058]
+العنوان: Allowance compensation basis
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: The method used to compensate the policyholder for the reimbursable expenses inc
+
+58. Allowance compensation basis: The method used to compensate the policyholder for
+the reimbursable expenses incurred by the insured and submitted a claim for them,
+after applying the deductible.

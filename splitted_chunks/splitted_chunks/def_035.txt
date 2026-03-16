@@ -1,0 +1,9 @@
+[المستند 5035]
+العنوان: Inpatient (hospital admission)
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: Registration of the insured person as a patient for admission in the hospital un
+
+35. Inpatient (hospital admission): Registration of the insured person as a patient for
+admission in the hospital until at least the next morning, including a Patient admitted
+with this intention who leaves hospital for any reason without staying overnight

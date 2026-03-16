@@ -1,0 +1,11 @@
+[المستند 5037]
+العنوان: Telemedicine
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: Using electronic information and communication technology means to provide diagn
+
+37. Telemedicine: Using electronic information and communication technology means to
+provide diagnostic, screening, and medical inspection services to the patient, including,
+for example, telemedicine and health using smartphones (Health Mobile). Other forms
+telemedicine includes (teleconsultation, tele-expert consultation, remote assistance,
+other medical opinions)

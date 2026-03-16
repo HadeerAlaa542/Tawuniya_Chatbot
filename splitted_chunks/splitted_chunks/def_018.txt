@@ -1,0 +1,7 @@
+[المستند 5018]
+العنوان: Employer
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: A natural or corporate person employing one or more employees
+
+18. Employer: A natural or corporate person employing one or more employees

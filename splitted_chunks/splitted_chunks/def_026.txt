@@ -1,0 +1,9 @@
+[المستند 5026]
+العنوان: Disease
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: Illness or conditions that affects the insured person and necessarily requires m
+
+26. Disease: Illness or conditions that affects the insured person and necessarily requires
+medical treatment from a licensed doctor before and during the period of health
+insurance.

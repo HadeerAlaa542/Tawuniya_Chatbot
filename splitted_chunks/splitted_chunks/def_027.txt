@@ -1,0 +1,8 @@
+[المستند 5027]
+العنوان: Accident
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: The sudden and unexpected, unforeseen, occurrence physical event during the heal
+
+27. Accident: The sudden and unexpected, unforeseen, occurrence physical event during
+the health insurance period.

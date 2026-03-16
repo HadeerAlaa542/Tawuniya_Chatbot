@@ -1,0 +1,8 @@
+[المستند 5033]
+العنوان: Outpatient treatment
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: The beneficiary visits outpatient clinics for diagnosis or medical treatment.
+
+33. Outpatient treatment: The beneficiary visits outpatient clinics for diagnosis or medical
+treatment.

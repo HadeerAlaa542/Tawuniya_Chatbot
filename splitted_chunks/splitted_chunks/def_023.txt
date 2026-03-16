@@ -1,0 +1,9 @@
+[المستند 5023]
+العنوان: A hospital
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: A health facility approved by the CHI, accepted by the policyholder and the insu
+
+23. A hospital: A health facility approved by the CHI, accepted by the policyholder and the
+insurance company, and licensed to work as a hospital under the regulations to provide
+health services for which compensation may be claimed under this policy.

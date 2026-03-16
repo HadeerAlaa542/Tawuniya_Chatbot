@@ -1,0 +1,7 @@
+[المستند 5016]
+العنوان: Policy Holder
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: A natural or corporate person in whose name the policy is issued
+
+16. Policy Holder: A natural or corporate person in whose name the policy is issued

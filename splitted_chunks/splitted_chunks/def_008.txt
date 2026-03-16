@@ -1,0 +1,8 @@
+[المستند 5008]
+العنوان: Effective period
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: The number of days during which the policy will be effective if the full subscri
+
+8. Effective period: The number of days during which the policy will be effective if the
+full subscription indicated in the policy schedule is not paid.

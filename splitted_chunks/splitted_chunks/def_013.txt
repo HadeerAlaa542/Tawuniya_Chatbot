@@ -1,0 +1,8 @@
+[المستند 5013]
+العنوان: Coverage limits
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: The maximum liability of the insurance company as specified in the policy schedu
+
+13. Coverage limits: The maximum liability of the insurance company as specified in the
+policy schedule for any insured person before applying the deductible.

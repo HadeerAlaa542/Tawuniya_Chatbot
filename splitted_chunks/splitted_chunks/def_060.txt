@@ -1,0 +1,10 @@
+[المستند 5060]
+العنوان: Claim
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: A request, accompanied by supporting financial and medical documents, submitted 
+
+60. Claim: A request, accompanied by supporting financial and medical documents,
+submitted to the insurance company or representative thereof by the service provider,
+the insured or the policyholder for indemnification of expenses of healthcare services
+covered by the policy.

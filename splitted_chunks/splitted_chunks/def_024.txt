@@ -1,0 +1,17 @@
+[المستند 5024]
+العنوان: Licensed doctor
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: Practicing the medical profession with the appropriate scientific qualification 
+
+24. Licensed doctor: Practicing the medical profession with the appropriate scientific
+qualification according to the classification of the Saudi Commission for Health Specialties (SCFHS) and is licensed to practice the medical profession by the Ministry
+of Health.
+Primary care: Health services provided by medical teams under the supervision of
+qualified practitioners so that these services are comprehensive, continuous,
+coordinated and based on Value-Based Healthcare. Primary care ranges from
+counseling and prevention to treatment of organic and psychological diseases for all
+ages and categories of beneficiaries, maternity care and child health services,
+rehabilitation, palliative care, urgent care services, chronic disease care, population
+health and others as needed to serve beneficiaries registered with primary care
+providers and under approved medical best practices.

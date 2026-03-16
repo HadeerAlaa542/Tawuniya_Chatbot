@@ -1,0 +1,8 @@
+[المستند 5007]
+العنوان: Health insurance term
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: The period indicated in the policy schedule for which health insurance remains v
+
+7. Health insurance term: The period indicated in the policy schedule for which health
+insurance remains valid.

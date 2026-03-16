@@ -1,0 +1,16 @@
+[المستند 5022]
+العنوان: Preferred Provider Network (PPN)
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: A group of healthcare service providers approved by the CHI and specified by the
+
+22. Preferred Provider Network (PPN): A group of healthcare service providers approved
+by the CHI and specified by the insurance company to provide healthcare services to
+the insured. These services are directly credited to the insurance company's account.
+This network includes the following levels of health services:
+- Level 1 (primary health care).
+- Level 2 (public hospitals).
+- Level 3 (specialized or reference hospitals).
+- Other complementary health service provider centers (such as One-day
+surgery centers, pharmacies, physiotherapy centers, eyeglasses shops,
+Telemedicine, Home health care).

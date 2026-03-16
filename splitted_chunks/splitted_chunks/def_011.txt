@@ -1,0 +1,8 @@
+[المستند 5011]
+العنوان: Benefit
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: Cost of providing healthcare services included in the insurance coverage within 
+
+11. Benefit: Cost of providing healthcare services included in the insurance coverage within
+the limits indicated in the policy schedule

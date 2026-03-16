@@ -1,0 +1,8 @@
+[المستند 5055]
+العنوان: Premium (subscription)
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: Amount paid by the policyholder to the insurance company for the insurance cover
+
+55. Premium (subscription): Amount paid by the policyholder to the insurance company
+for the insurance coverage provided by the policy during the insurance term.

@@ -1,0 +1,10 @@
+[المستند 5021]
+العنوان: Service provider
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: healthcare facilities (governmental/non-governmental) licensed to provide health
+
+21. Service provider: healthcare facilities (governmental/non-governmental) licensed to
+provide healthcare services in the Kingdom under relevant laws and rules approved by
+the Council, such as hospitals, general, and specialized medical complexes, diagnostic
+centers, clinics, pharmacies, laboratories, physiotherapy, or radiotherapy centers.

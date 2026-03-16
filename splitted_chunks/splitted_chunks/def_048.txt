@@ -1,0 +1,9 @@
+[المستند 5048]
+العنوان: Human organ
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: Any part of the human body (dead or alive), its tissues or any of its components
+
+48. Human organ: Any part of the human body (dead or alive), its tissues or any of its
+components, which can be used by transplanting them into another human body,
+except for blood.

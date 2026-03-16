@@ -1,0 +1,9 @@
+[المستند 5019]
+العنوان: Employee
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: Every natural person working for and under the management and supervision of an 
+
+19. Employee: Every natural person working for and under the management and
+supervision of an employer in return for a wage, even if the employee is not under his
+immediate supervision

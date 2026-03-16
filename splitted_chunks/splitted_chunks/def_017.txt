@@ -1,0 +1,8 @@
+[المستند 5017]
+العنوان: Beneficiary or insured
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: A natural person (or persons) to whom coverage is provided under the policy.
+
+17. Beneficiary or insured: A natural person (or persons) to whom coverage is provided
+under the policy.

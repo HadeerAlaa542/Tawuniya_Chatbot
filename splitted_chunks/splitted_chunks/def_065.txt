@@ -1,0 +1,8 @@
+[المستند 5065]
+العنوان: Age calculation
+التصنيف: تعريفات التأمين
+الرابط: definitions
+الوصف: Process by which age is calculated according to the calendar year starting at th
+
+65. Age calculation: Process by which age is calculated according to the calendar year
+starting at the beginning of January and ending at the end of December.
